@@ -1,6 +1,6 @@
 %define name    huskybse
 %define version 1.0.0
-%define release 9
+%define release 10
 
 Summary:	Common files for all packages of the Husky-project
 Name:		%{name}
